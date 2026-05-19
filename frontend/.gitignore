@@ -1,0 +1,24 @@
+# Node
+node_modules
+dist
+
+# Vue
+.vite
+
+# Java
+target/
+*.class
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# VSCode
+.vscode/
+
+# Logs
+*.log
+
+# Env
+.env

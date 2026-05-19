@@ -1,0 +1,41 @@
+
+Um sistema web para empresa de comunicação visual com:
+
+1. 📦 Gestão de materiais
+Cadastro de materiais (ex: lona, ACM, tinta, estrutura metálica)
+Preço por unidade (m², metro, unidade)
+Controle básico de estoque (opcional)
+2. 💰 Geração de orçamentos
+Criar orçamento por cliente
+Adicionar itens:
+Material
+Quantidade
+Dimensões (ex: largura x altura)
+Cálculo automático:
+Custo total
+Margem de lucro
+Valor final
+
+👉 Isso aqui é o coração do sistema
+
+3. 👤 Cadastro de clientes
+Nome
+Telefone / WhatsApp
+Endereço
+Histórico de orçamentos
+4. 📅 Agenda / organização
+Calendário com:
+Instalações
+Entregas
+Produção
+Status:
+Pendente
+Em andamento
+Finalizado
+5. 📄 Exportação de orçamento
+Gerar PDF bonito pra enviar no WhatsApp
+Com:
+Logo da empresa
+Dados do cliente
+Lista de itens
+Total

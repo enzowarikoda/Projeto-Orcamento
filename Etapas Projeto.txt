@@ -1,0 +1,33 @@
+🧠 Estrutura técnica (Vue.js)
+Frontend
+Vue 3 + Vite
+Pinia (estado global)
+Vue Router
+Backend (recomendado)
+
+Se quiser algo mais profissional:
+
+Node.js (Express) ou
+Java (Spring Boot) 👉 já que você conhece
+Banco de dados
+MySQL ou PostgreSQL
+
+
+
+
+🔥 1. Cálculo automático por área
+
+Ex:
+
+Banner 2x1m → calcula m² automaticamente
+🔥 2. Margem de lucro ajustável
+Ex: +30% automático
+🔥 3. Histórico inteligente
+“Esse cliente já pediu algo parecido antes”
+🔥 4. Dashboard
+Total vendido no mês
+Orçamentos aprovados
+Serviços em andamento
+🔥 5. Responsivo (funcionar no celular)
+
+👉 MUITO importante, porque ele vai usar no dia a dia
